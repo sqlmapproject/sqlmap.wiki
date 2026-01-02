@@ -1,5 +1,9 @@
 # History
 
+## 2026
+
+* **Jan 1**, stable version [1.10](https://github.com/sqlmapproject/sqlmap/releases/tag/1.10) released ([changeset](https://github.com/sqlmapproject/sqlmap/compare/1.9...1.10), [issues](https://github.com/sqlmapproject/sqlmap/milestone/11?closed=1)).
+
 ## 2025
 
 * **Jan 2**, stable version [1.9](https://github.com/sqlmapproject/sqlmap/releases/tag/1.9) released ([changeset](https://github.com/sqlmapproject/sqlmap/compare/1.8...1.9), [issues](https://github.com/sqlmapproject/sqlmap/milestone/10?closed=1)).
