@@ -8,6 +8,7 @@
 * [[Dependencies]] - Information about used third-party libraries and tools
 * [[History]] - History from 2006 to 2026
 * [[Usage]] - Exhaustive breakdown of all **options** and **switches** together with **examples**
+* [[REST API]] - Using `sqlmapapi.py` for programmatic integration and automation
 * [[License]] - Copyright information
 
 <br>
