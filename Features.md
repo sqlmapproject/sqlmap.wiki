@@ -68,4 +68,4 @@ sqlmap relies on Metasploit to create the shellcode and implements four differen
 
 ## Demo
 
-You can watch demo videos on [Bernardo](http://www.youtube.com/user/inquisb/videos) and [Miroslav](http://www.youtube.com/user/stamparm/videos) YouTube pages. Also, you can find lots of examples against publicly available vulnerable web applications made for legal web assessment [here](http://unconciousmind.blogspot.com/search/label/sqlmap).
+You can watch demo videos on [Bernardo](http://www.youtube.com/user/inquisb/videos) YouTube pages.
