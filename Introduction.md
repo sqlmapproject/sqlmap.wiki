@@ -40,6 +40,8 @@ sqlmap can automate the process of identifying and exploiting this type of vulne
 
 ...and depending on supplied options, it will enumerate data or takeover the database server entirely.
 
+> If you want to try the steps that follow against a live, safe target, a deliberately vulnerable demo shop is kept online at [sekumart.sekuripy.hr](https://sekumart.sekuripy.hr) (e.g. `-u "https://sekumart.sekuripy.hr/product.php?id=1"`).
+
 There exist many resources on the web explaining in depth how to detect, exploit and prevent SQL injection vulnerabilities in web applications. It is recommended that you read them before going much further with sqlmap.
 
 ## Direct connection to the database management system

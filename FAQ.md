@@ -87,6 +87,14 @@ Hence, if you are keen on keeping a closer look at the development you can:
 
 **No**.
 
+## Where can I practise using sqlmap?
+
+Only against a target you own or have explicit permission to test. If you just want a safe and legal playground, [**sekumart**](https://sekumart.sekuripy.hr) is a deliberately vulnerable demo shop kept online for exactly this purpose. It exposes SQL injection in many different contexts (`GET`, `POST`, `Cookie`, JSON body, `ORDER BY`, boolean/time-based blind, ...) alongside other common web flaws (XSS, LFI, open redirect, ...), and it is intentionally hardened to be *read-only* so there is nothing to break:
+
+    python sqlmap.py -u "https://sekumart.sekuripy.hr/product.php?id=1" --banner
+
+It can also be self-hosted as a single Docker container.
+
 ## Tool `xyz` works against the target, while sqlmap doesn't!
 
 Please use that other tool.
