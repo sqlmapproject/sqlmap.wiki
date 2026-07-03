@@ -88,7 +88,7 @@ taskid=$(curl -s -u "$AUTH" "$API/task/new" | grep -o '[a-f0-9]\{16\}')
 curl -u "$AUTH" \
   -H "Content-Type: application/json" \
   -X POST \
-  -d '{"url":"http://testasp.vulnweb.com/showforum.asp?id=1"}' \
+  -d '{"url":"https://sekumart.sekuripy.hr/product.php?id=1"}' \
   "$API/scan/$taskid/start"
 
 curl -u "$AUTH" "$API/scan/$taskid/status"
@@ -270,7 +270,7 @@ Example:
 curl -u "$AUTH" \
   -H "Content-Type: application/json" \
   -X POST \
-  -d '{"url":"http://testasp.vulnweb.com/showforum.asp?id=1","level":2,"risk":1}' \
+  -d '{"url":"https://sekumart.sekuripy.hr/product.php?id=1","level":2,"risk":1}' \
   "$API/option/$taskid/set"
 ```
 
@@ -305,7 +305,7 @@ Example:
 curl -u "$AUTH" \
   -H "Content-Type: application/json" \
   -X POST \
-  -d '{"url":"http://testasp.vulnweb.com/showforum.asp?id=1"}' \
+  -d '{"url":"https://sekumart.sekuripy.hr/product.php?id=1"}' \
   "$API/scan/$taskid/start"
 ```
 
@@ -324,7 +324,7 @@ You can also pass more sqlmap options:
 curl -u "$AUTH" \
   -H "Content-Type: application/json" \
   -X POST \
-  -d '{"url":"http://testasp.vulnweb.com/showforum.asp?id=1","batch":true,"level":2,"risk":1,"technique":"BEUSTQ"}' \
+  -d '{"url":"https://sekumart.sekuripy.hr/product.php?id=1","batch":true,"level":2,"risk":1,"technique":"BEUSTQ"}' \
   "$API/scan/$taskid/start"
 ```
 
@@ -521,7 +521,7 @@ Downloads a file from sqlmap's output directory. The response contains Base64-en
 Example:
 
 ```bash
-curl -u "$AUTH" "$API/download/$taskid/testasp.vulnweb.com/log"
+curl -u "$AUTH" "$API/download/$taskid/sekumart.sekuripy.hr/log"
 ```
 
 Response:
@@ -674,7 +674,7 @@ Useful client commands include:
 Example:
 
 ```text
-api> new -u "http://testasp.vulnweb.com/showforum.asp?id=1"
+api> new -u "https://sekumart.sekuripy.hr/product.php?id=1"
 api (1a2b3c4d5e6f7890)> status
 api (1a2b3c4d5e6f7890)> log
 api (1a2b3c4d5e6f7890)> data
@@ -745,7 +745,7 @@ echo "Task ID: $taskid"
 curl -u "$AUTH" \
   -H "Content-Type: application/json" \
   -X POST \
-  -d '{"url":"http://testasp.vulnweb.com/showforum.asp?id=1","batch":true}' \
+  -d '{"url":"https://sekumart.sekuripy.hr/product.php?id=1","batch":true}' \
   "$API/scan/$taskid/start"
 
 # Poll status
