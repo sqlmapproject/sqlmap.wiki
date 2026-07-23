@@ -32,8 +32,8 @@ Available API-specific command line options:
 
 | Option | Description |
 | --- | --- |
-| `-s`, `--server` | Run as a REST-JSON API server |
-| `-c`, `--client` | Run as a REST-JSON API client |
+| `-s`, `--server` | Run as a REST API server |
+| `-c`, `--client` | Run as a REST API client |
 | `-H`, `--host` | Host of the REST API server |
 | `-p`, `--port` | Port of the REST API server |
 | `--adapter` | Server adapter to use |
@@ -141,7 +141,7 @@ Response:
 ```json
 {
   "success": true,
-  "version": "1.9.12.1#dev",
+  "version": "1.10.7.176#dev",
   "api_version": 2
 }
 ```
@@ -282,7 +282,7 @@ Response:
 }
 ```
 
-Unsupported, read-only and unknown options are rejected:
+Unsupported, read-only and unknown options are rejected. An unknown (e.g. misspelled) option is rejected with an `Unknown option ...` message:
 
 ```json
 {
@@ -290,6 +290,8 @@ Unsupported, read-only and unknown options are rejected:
   "message": "Unknown option 'doesNotExist'"
 }
 ```
+
+A handful of interactive/CLI-only options cannot be driven over the API and are rejected as unsupported (`Unsupported option '<name>'`): `sqlShell`, `wizard`, `evalCode`, `alert` and `reportJson`.
 
 Read-only API-controlled options include `api`, `taskid` and `database`.
 

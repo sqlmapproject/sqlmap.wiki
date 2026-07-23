@@ -26,7 +26,7 @@ Where `C:\PythonXX` is the path where you installed [Python](http://www.python.o
 
 ## Can I embed sqlmap into a proprietary software?
 
-If you wish to embed sqlmap technology into proprietary software, we sell alternative licenses (contact [sales@sqlmap.org](sales@sqlmap.org))
+If you wish to embed sqlmap technology into proprietary software, we sell alternative licenses (contact [sales@sqlmap.org](mailto:sales@sqlmap.org))
 
 ## How can I report bugs or request new features?
 
@@ -72,16 +72,11 @@ sqlmap is the result of numerous hours of passionated work from a small team of 
 
 ## How can I follow closely the development?
 
-We tend to keep our Twitter page, [@sqlmap](https://twitter.com/sqlmap), up to date with the development. We certainly update it more often than the [mailing list](http://news.gmane.org/gmane.comp.security.sqlmap).
-Hence, if you are keen on keeping a closer look at the development you can:
+The [GitHub repository](https://github.com/sqlmapproject/sqlmap) is where all development happens and is the best place to follow it closely. If you are keen on keeping a closer look you can:
 
-* [Watch](https://github.com/sqlmapproject/sqlmap/toggle_watch) the project on GitHub given you have a GitHub account.
-* Subscribe to the [Atom feed](https://github.com/sqlmapproject/sqlmap/commits/master.atom) in your feed reader of choice.
-* Follow us on Twitter, [@sqlmap](https://twitter.com/sqlmap).
-* Watch demos on YouTube: [#1](http://www.youtube.com/user/inquisb/videos) and [#2](http://www.youtube.com/user/stamparm/videos).
-* Subscribe to the [mailing list](http://news.gmane.org/gmane.comp.security.sqlmap).
- * Alternatively, you can subscribe to the [RSS feed](http://rss.gmane.org/messages/complete/gmane.comp.security.sqlmap).
- * You can also browse the [posts' archive](http://news.gmane.org/gmane.comp.security.sqlmap) online.
+* Use the **Watch** button on the [GitHub repository](https://github.com/sqlmapproject/sqlmap) (requires a GitHub account) to be notified of activity.
+* Subscribe to the [commits Atom feed](https://github.com/sqlmapproject/sqlmap/commits/master.atom) in your feed reader of choice.
+* Follow [@sqlmap](https://twitter.com/sqlmap) on X (Twitter).
 
 ## Can you hack a site for me?
 
@@ -118,6 +113,14 @@ We get occasional rage bursts from unknown people. It should be emphasized that 
 
 Done. Both Python 2 and 3 are supported from May of 2019.
 
+## Does sqlmap test anything besides SQL injection?
+
+Yes. Alongside SQL injection, sqlmap ships dedicated engines for several related server-side injection classes, each enabled by its own switch: `--nosql` (NoSQL), `--graphql` (injection reached through a GraphQL endpoint), `--ldap`, `--xpath`, `--ssti` (server-side template injection), `--xxe` (XML External Entity) and `--hql` (Hibernate HQL/JPQL). Only one may be used per run, and each is self-contained: it detects and then exploits within that technique's own workflow (dumping reachable data, reading files, running OS commands for SSTI, etc.), so the usual SQL enumeration switches (`--dbs`, `--tables`, `--dump`, ...) do not apply to them. See the [[Usage]] page for details and console examples.
+
+## Can sqlmap connect straight to a database without a web application?
+
+Yes, via the `-d` switch. Provide a connection string (e.g. `-d "mysql://user:pass@127.0.0.1:3306/testdb"`) and sqlmap will run enumeration, `--sql-query`/`--sql-shell` and the takeover features directly against the DBMS, bypassing SQL injection entirely. This obviously requires valid credentials. For many database management systems no external driver is needed - sqlmap ships a dependency-free pure-Python wire-protocol client (see [[Dependencies]]).
+
 ## How can I shorten the payloads injected by sqlmap?
 
 You can provide sqlmap with the following switch:
@@ -128,37 +131,25 @@ However, on the other hand you might lose the benefits provided by this switch i
 
 ## What does `WARNING unknown charset '...'` mean?
 
-sqlmap needs to properly decode page content to be able to properly detect and deal with internationalized characters. In some cases web developers are doing mistakes when declaring used web page charset (e.g. `iso_8859` instead of standardized name `iso-8859`), which can cause problems. As a failsafe mechanism we have incorporated heuristic detection engine [chardet](http://chardet.feedparser.org/), so in most cases sqlmap will deal with this kind of problems automatically.
+sqlmap needs to properly decode page content to be able to properly detect and deal with internationalized characters. In some cases web developers are doing mistakes when declaring used web page charset (e.g. `iso_8859` instead of standardized name `iso-8859`), which can cause problems. As a failsafe mechanism we have incorporated heuristic detection engine [chardet](https://github.com/chardet/chardet), so in most cases sqlmap will deal with this kind of problems automatically.
 Nevertheless, you are strongly advised to report us back those typographic *mistakes* so we could handle them manually inside the code.
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/737)
-[#2](http://thread.gmane.org/gmane.comp.security.sqlmap/1232)
-[#3](http://thread.gmane.org/gmane.comp.security.sqlmap/1239)
 
 ## How to use sqlmap with `mod_rewrite` enabled?
 
 Append an asterisk, `*`, to the place where sqlmap should check for injections in URI itself. For example, `./sqlmap.py -u "http://target.tld/id1/1*/id2/2"`, sqlmap will inject its payloads at that place marked with `*` character.
 This feature also applies to POST data. Multiple injection points are supported and will be assessed sequentially.
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/731)
-[#2](http://thread.gmane.org/gmane.comp.security.sqlmap/728)
-[#3](http://thread.gmane.org/gmane.comp.security.sqlmap/1258)
 
 ## Why is sqlmap not able to get password hashes in some cases?
 
 The session user most probably does not have enough permissions for querying on a system table containing password hashes.
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/714)
 
 ## What does switch `--text-only` do?
 
 Switch `--text-only` is used for removing non-textual data (tags, javascripts, styles, etc.) from the retrieved page content to further improve SQL injection detection capabilities.
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/699)
 
 ## I am getting `[CRITICAL] connection timed` while I am able to browse the site normally?
 
@@ -167,15 +158,11 @@ kind of situations you are advised to use switch `--random-agent`.
 If you are getting those kind of messages for all targets then you most probably need to properly set up your proxy settings (switches `--proxy`
 and/or `--ignore-proxy`).
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/1241)
 
 ## Is it possible to use `INSERT/UPDATE` SQL commands via `--sql-query`, `--sql-shell` and `--sql-file`?
 
 It is possible to run those statements as well as any other statement on the target database given that stacked queries SQL injection is supported by the vulnerable application or you are connecting directly to the database with `-d` switch and the session user has such privileges (or a privilege escalation vector has been injected upfront).
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/1237)
 
 ## sqlmap is not able to detect/exploit injection while other commercial tools are?
 
@@ -183,8 +170,6 @@ In most of those kind of cases blatant error message detection is used by commer
 DBMS error message does not mean that the affected web application is vulnerable to SQL injection attacks. sqlmap goes several steps further and never claims
 an injection point without making through tests if it can be exploited on the first place.
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/970)
 
 ## How can I dump only certain entries of a table based on my condition?
 
@@ -209,12 +194,7 @@ For example:
 
     --sql-query "SELECT user, password FROM users WHERE privilege='admin'"
 
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/2309)
 
 ## Where can I find old versions of sqlmap?
 
 From the [Tags](https://github.com/sqlmapproject/sqlmap/tags) page on GitHub.
-
-Question(s):
-[#1](http://thread.gmane.org/gmane.comp.security.sqlmap/2290)

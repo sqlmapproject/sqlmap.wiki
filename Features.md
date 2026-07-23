@@ -4,9 +4,9 @@ Features implemented in sqlmap include:
 
 ## Generic features
 
-* Full support for **MySQL**, **Oracle**, **PostgreSQL**, **Microsoft SQL Server**, **Microsoft Access**, **IBM DB2**, **SQLite**, **Firebird**, **Sybase**, **SAP MaxDB**, **Informix**, **MariaDB**, **Percona**, **MemSQL**, **TiDB**, **CockroachDB**, **HSQLDB**, **H2**, **MonetDB**, **Apache Derby**, **Amazon Redshift**, **Vertica**, **Mckoi**, **Presto**, **Altibase**, **MimerSQL**, **CrateDB**, **Greenplum**,  **Drizzle**, **Apache Ignite**, **Cubrid**, **InterSystems Cache**, **IRIS**, **eXtremeDB**, **FrontBase**, **Raima Database Manager**, **YugabyteDB**, **Aurora**, **OpenGauss**, **ClickHouse**, **Virtuoso**, **DM8**, **Snowflake**, **Spanner**, **Trino**, **SAP Hana** and **DuckDB** database management systems.
+* Full support for **MySQL**, **Oracle**, **PostgreSQL**, **Microsoft SQL Server**, **Microsoft Access**, **IBM DB2**, **SQLite**, **Firebird**, **Sybase**, **SAP MaxDB**, **Informix**, **MariaDB**, **Percona**, **MemSQL**, **TiDB**, **Doris**, **StarRocks**, **CockroachDB**, **HSQLDB**, **H2**, **MonetDB**, **Apache Derby**, **Amazon Redshift**, **Vertica**, **Mckoi**, **Presto**, **Altibase**, **MimerSQL**, **CrateDB**, **Greenplum**,  **Drizzle**, **Apache Ignite**, **Cubrid**, **InterSystems Cache**, **IRIS**, **eXtremeDB**, **FrontBase**, **Raima Database Manager**, **YugabyteDB**, **Aurora**, **EnterpriseDB**, **Yellowbrick**, **OpenGauss**, **ClickHouse**, **Virtuoso**, **DM8**, **Snowflake**, **Spanner**, **Trino**, **SAP HANA** and **DuckDB** database management systems.
 * Full support for six SQL injection techniques: **boolean-based blind**, **time-based blind**, **error-based**, **UNION query**, **stacked queries** and **inline queries**.
-* Support for five non-SQL server-side injection techniques: **NoSQL injection**, **GraphQL injection**, **LDAP injection**, **XPath injection** and **server-side template injection**.
+* Support for seven non-SQL server-side injection techniques: **NoSQL injection**, **GraphQL injection**, **LDAP injection**, **XPath injection**, **server-side template injection**, **XML External Entity (XXE) injection** and **HQL/JPQL (Hibernate ORM) injection**.
 * Support to **directly connect to the database** without passing via a SQL injection, by providing DBMS credentials, IP address, port and database name.
 * It is possible to provide a single target URL, get the list of targets from [Burp proxy](http://portswigger.net/suite/) or [WebScarab proxy](http://www.owasp.org/index.php/Category:OWASP_WebScarab_Project) requests log files, get the whole HTTP request from a text file or get the list of targets by providing sqlmap with a Google dork which queries [Google](http://www.google.com) search engine and parses its results page. You can also define a regular-expression based scope that is used to identify which of the parsed addresses to test.
 * Tests provided **GET** parameters, **POST** parameters, HTTP **Cookie** header values, HTTP **User-Agent** header value and HTTP **Referer** header value to identify and exploit SQL injection vulnerabilities. It is also possible to specify a comma-separated list of specific parameter(s) to test.
@@ -23,16 +23,13 @@ Features implemented in sqlmap include:
 * Automatically saves the session (queries and their output, even if partially retrieved) on a textual file in real time while fetching the data and **resumes the injection** by parsing the session file.
 * Support to read options from a configuration INI file rather than specify each time all of the switches on the command line. Support also to generate a configuration file based on the command line switches provided.
 * Support to **replicate the back-end database tables structure and entries** on a local SQLite 3 database.
-* Option to update sqlmap to the latest development version from the subversion repository.
+* Option to update sqlmap to the latest development version directly from the [Git repository](https://github.com/sqlmapproject/sqlmap).
 * Support to parse HTTP(S) responses and display any DBMS error message to the user.
-* Integration with other IT security open source projects, [Metasploit](http://metasploit.com) and [w3af](http://w3af.sourceforge.net).
+* Integration with the [Metasploit](https://www.metasploit.com) exploitation framework for out-of-band operating-system takeover (shellcode execution, Meterpreter, SMB relay).
 
 ## Fingerprint and enumeration features
 
-* **Extensive back-end database software version and underlying operating system fingerprint** based upon
-[error messages](http://bernardodamele.blogspot.com/2007/06/database-management-system-fingerprint.html),
-[banner parsing](http://bernardodamele.blogspot.com/2007/06/database-management-system-fingerprint.html),
-[functions output comparison](http://bernardodamele.blogspot.com/2007/07/more-on-database-management-system.html) and [specific features](http://bernardodamele.blogspot.com/2007/07/more-on-database-management-system.html) such as MySQL comment injection. It is also possible to force the back-end database management system name if you already know it.
+* **Extensive back-end database software version and underlying operating system fingerprint** based upon error messages, banner parsing, functions output comparison and specific features such as MySQL comment injection. It is also possible to force the back-end database management system name if you already know it.
 * Basic web server software and web application technology fingerprint.
 * Support to retrieve the DBMS **banner**, **session user** and **current database** information. The tool can also check if the session user is a **database administrator** (DBA).
 * Support to enumerate **users, password hashes, privileges, roles, databases, tables and columns**.
