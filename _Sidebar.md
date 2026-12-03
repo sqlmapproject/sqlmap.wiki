@@ -1,7 +1,7 @@
 ### Contents
 ----
 #### User's manual
-* [[Introduction]] - Introductory to sqlmap
+* [[Introduction]] - Introduction to sqlmap
 * [[Techniques]] - SQLi techniques supported by sqlmap
 * [[Features]] - Brief list of supported features
 * [[Download and update]] - Keep your copy up-to-date
@@ -16,5 +16,5 @@
 ----
 #### Miscellaneous
 * [[FAQ]] - Frequently Asked Questions
-* [[Presentations]] - Materials from sqlmap team presented at conferences
-* [[Screenshots]] - Collection of screenshots demonstrating some of features
+* [[Presentations]] - Materials presented by the sqlmap team at conferences
+* [[Screenshots]] - Collection of screenshots demonstrating some of the features

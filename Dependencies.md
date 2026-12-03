@@ -21,7 +21,7 @@ For any other database management system - or when you prefer to use a native/op
 * Microsoft Access: [python-pyodbc](https://github.com/mkleehammer/pyodbc)
 * Firebird: [python3-firebirdsql](https://github.com/nakagami/pyfirebirdsql)
 * IBM DB2 / Informix: [python ibm-db](https://github.com/ibmdb/python-ibmdb)
-* HSQLDB / InterSystems Cache: [JayDeBeApi](https://pypi.python.org/pypi/JayDeBeApi/) + [JPype](https://github.com/jpype-project/jpype)
+* HSQLDB / InterSystems Cache: [JayDeBeApi](https://pypi.org/project/JayDeBeApi/) + [JPype](https://github.com/jpype-project/jpype)
 * MonetDB: [pymonetdb](https://github.com/gijzelaerr/pymonetdb)
 * Apache Derby: [pydrda](https://github.com/nakagami/pydrda)
 * Vertica: [vertica-python](https://github.com/vertica/vertica-python)

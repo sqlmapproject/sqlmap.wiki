@@ -2,7 +2,7 @@
 
 ## What is sqlmap?
 
-sqlmap is an open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over of database servers. It comes with a powerful detection engine, many niche features for the ultimate penetration tester and a broad range of switches lasting from database fingerprinting, over data fetching from the database, to accessing the underlying file system and executing commands on the operating system via out-of-band connections.
+sqlmap is an open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over database servers. It comes with a powerful detection engine, many niche features for the ultimate penetration tester and a broad range of switches ranging from database fingerprinting, over data fetching from the database, to accessing the underlying file system and executing commands on the operating system via out-of-band connections.
 
 ## How do I execute sqlmap?
 
@@ -18,13 +18,13 @@ If you are running on a Windows system type the following command from a termina
 
     C:\PythonXX\python.exe sqlmap.py -h
 
-Where `C:\PythonXX` is the path where you installed [Python](http://www.python.org) **2.7** or **3.x**.
+Where `C:\PythonXX` is the path where you installed [Python](https://www.python.org) **2.7** or **3.x**.
 
 ## Can I integrate sqlmap with a security tool I am developing?
 
-**Yes**. sqlmap is released under the terms of the [GPLv2](http://www.gnu.org/licenses/gpl-2.0.html), which means that any derivative work must be distributed without further restrictions on the rights granted by the General Public License itself.
+**Yes**. sqlmap is released under the terms of the [GPLv2](https://www.gnu.org/licenses/gpl-2.0.html), which means that any derivative work must be distributed without further restrictions on the rights granted by the General Public License itself.
 
-## Can I embed sqlmap into a proprietary software?
+## Can I embed sqlmap into proprietary software?
 
 If you wish to embed sqlmap technology into proprietary software, we sell alternative licenses (contact [sales@sqlmap.org](mailto:sales@sqlmap.org))
 
@@ -53,30 +53,30 @@ In order to maintain consistency and readability throughout the code, we ask tha
 * Wrap code to 76 columns when possible.
 * Avoid tabbing, use four blank spaces instead.
 * Before you put time into a non-trivial patch, it is worth discussing it on the [mailing list](https://lists.sourceforge.net/lists/listinfo/sqlmap-users) or privately by [email](mailto:dev@sqlmap.org).
-* Do not change style on numerous files in one single pull request, we can [discuss](mailto:dev@sqlmap.org) about those before doing any major restyling, but be sure that personal preferences not having a strong support in [PEP 8](http://www.python.org/dev/peps/pep-0008/) will likely to be rejected.
-* Make changes on less than five files per single pull request - there is rarely a good reason to have more than five files changed on one pull request, as this dramatically increases the review time required to land (commit) any of those pull requests.
-* Style that is too different from main branch will be ''adapted'' by the developers side.
+* Do not change style on numerous files in one single pull request, we can [discuss](mailto:dev@sqlmap.org) those before doing any major restyling, but be sure that personal preferences not having a strong support in [PEP 8](https://www.python.org/dev/peps/pep-0008/) will likely be rejected.
+* Make changes to fewer than five files per single pull request - there is rarely a good reason to have more than five files changed on one pull request, as this dramatically increases the review time required to land (commit) any of those pull requests.
+* Style that is too different from main branch will be ''adapted'' by the developers.
 * Do not touch anything inside `thirdparty/` and `extra/` folders.
 
-By submitting code contributions to the sqlmap developers, to the mailing lists, or via Git pull request, checking them into the sqlmap source code repository, it is understood (unless you specify otherwise) that you are offering the sqlmap project the unlimited, non-exclusive right to reuse, modify, and relicense the code. sqlmap will always be available Open Source, but this is important because the inability to relicense code has caused devastating problems for other Free Software projects (such as KDE and NASM). If you wish to specify special license conditions of your contributions, just say so when you send them.
+By submitting code contributions to the sqlmap developers, to the mailing lists, or via Git pull request, checking them into the sqlmap source code repository, it is understood (unless you specify otherwise) that you are offering the sqlmap project the unlimited, non-exclusive right to reuse, modify, and relicense the code. sqlmap will always be available as Open Source, but this is important because the inability to relicense code has caused devastating problems for other Free Software projects (such as KDE and NASM). If you wish to specify special license conditions of your contributions, just say so when you send them.
 
 ## Can I actively contribute in the long-term development?
 
-We are constantly seeking for people who can write some clean Python code, are up to do security research, know about web application security, database assessment and takeover, software refactoring and are motivated to join the development team.
+We are constantly seeking people who can write clean Python code, are up for doing security research, know about web application security, database assessment and takeover, software refactoring and are motivated to join the development team.
 
-If this sounds interesting to you, send us your [pull requests](https://help.github.com/articles/using-pull-requests) - we are open to [discuss](mailto:dev@sqlmap.org) granting of push access to the main repository if you prove professionalism, motivation and ability to write proper Python code.
+If this sounds interesting to you, send us your [pull requests](https://help.github.com/articles/using-pull-requests) - we are open to [discussing](mailto:dev@sqlmap.org) granting of push access to the main repository if you prove professionalism, motivation and ability to write proper Python code.
 
 ## How can I support the development and show my appreciation?
 
-sqlmap is the result of numerous hours of passionated work from a small team of computer security enthusiasts. If you appreciated our work and you want to see sqlmap kept being developed, please consider making a [donation](https://www.paypal.com/uk/cgi-bin/webscr?cmd=_send-money&nav=1) to our efforts via [PayPal](https://www.paypal.com) to `donations@sqlmap.org`.
+sqlmap is the result of numerous hours of passionate work from a small team of computer security enthusiasts. If you appreciated our work and you want to see sqlmap continue to be developed, please consider making a [donation](https://www.paypal.com/uk/cgi-bin/webscr?cmd=_send-money&nav=1) to our efforts via [PayPal](https://www.paypal.com) to `donations@sqlmap.org`.
 
-## How can I follow closely the development?
+## How can I closely follow the development?
 
-The [GitHub repository](https://github.com/sqlmapproject/sqlmap) is where all development happens and is the best place to follow it closely. If you are keen on keeping a closer look you can:
+The [GitHub repository](https://github.com/sqlmapproject/sqlmap) is where all development happens and is the best place to follow it closely. If you are keen on keeping a closer eye you can:
 
 * Use the **Watch** button on the [GitHub repository](https://github.com/sqlmapproject/sqlmap) (requires a GitHub account) to be notified of activity.
 * Subscribe to the [commits Atom feed](https://github.com/sqlmapproject/sqlmap/commits/master.atom) in your feed reader of choice.
-* Follow [@sqlmap](https://twitter.com/sqlmap) on X (Twitter).
+* Follow [@sqlmap](https://x.com/sqlmap) on X.
 
 ## Can you hack a site for me?
 
@@ -96,7 +96,7 @@ Please use that other tool.
 
 ## Which tamper script to use to bypass a (WAF/IPS) protection?
 
-Don't use tamper scripts if you are not able to manually assess the target. Tamper scripts are used only in cases when the penetration tester knows how to bypass the protection in the first place (most probably after hours of request/response inspection). Blind usage and combination of numerous tamper scripts without the comprehension is always a bad idea.
+Don't use tamper scripts if you are not able to manually assess the target. Tamper scripts are used only in cases when the penetration tester knows how to bypass the protection in the first place (most probably after hours of request/response inspection). Blind usage and combination of numerous tamper scripts without comprehension is always a bad idea.
 
 ## My site was attacked with sqlmap. Stop developing it you *dumb f.cks*!?
 
@@ -107,11 +107,11 @@ We get occasional rage bursts from unknown people. It should be emphasized that 
     federal laws. Developers assume no liability and are not responsible for any misuse or
     damage caused by this program
 
-## When sqlmap will switch to Python 3?
+## When will sqlmap switch to Python 3?
 
 ~~Currently there is no pressure on Python projects to switch to the new version of Python interpreter, as the process of switching, especially on larger projects can be cumbersome (due to the few backward incompatibilities). The switch will take place eventually, but currently it is a very [low priority task](https://github.com/sqlmapproject/sqlmap/issues/93).~~
 
-Done. Both Python 2 and 3 are supported from May of 2019.
+Done. Both Python 2 and 3 are supported since May 2019.
 
 ## Does sqlmap test anything besides SQL injection?
 
@@ -131,13 +131,13 @@ However, on the other hand you might lose the benefits provided by this switch i
 
 ## What does `WARNING unknown charset '...'` mean?
 
-sqlmap needs to properly decode page content to be able to properly detect and deal with internationalized characters. In some cases web developers are doing mistakes when declaring used web page charset (e.g. `iso_8859` instead of standardized name `iso-8859`), which can cause problems. As a failsafe mechanism we have incorporated heuristic detection engine [chardet](https://github.com/chardet/chardet), so in most cases sqlmap will deal with this kind of problems automatically.
-Nevertheless, you are strongly advised to report us back those typographic *mistakes* so we could handle them manually inside the code.
+sqlmap needs to properly decode page content to be able to properly detect and deal with internationalized characters. In some cases web developers make mistakes when declaring the used web page charset (e.g. `iso_8859` instead of standardized name `iso-8859`), which can cause problems. As a failsafe mechanism we have incorporated a heuristic detection engine [chardet](https://github.com/chardet/chardet), so in most cases sqlmap will deal with this kind of problem automatically.
+Nevertheless, you are strongly advised to report back to us those typographic *mistakes* so we could handle them manually inside the code.
 
 
 ## How to use sqlmap with `mod_rewrite` enabled?
 
-Append an asterisk, `*`, to the place where sqlmap should check for injections in URI itself. For example, `./sqlmap.py -u "http://target.tld/id1/1*/id2/2"`, sqlmap will inject its payloads at that place marked with `*` character.
+Append an asterisk, `*`, to the place where sqlmap should check for injections in the URI itself. For example, `./sqlmap.py -u "http://target.tld/id1/1*/id2/2"`, sqlmap will inject its payloads at that place marked with `*` character.
 This feature also applies to POST data. Multiple injection points are supported and will be assessed sequentially.
 
 
@@ -148,14 +148,14 @@ The session user most probably does not have enough permissions for querying on 
 
 ## What does switch `--text-only` do?
 
-Switch `--text-only` is used for removing non-textual data (tags, javascripts, styles, etc.) from the retrieved page content to further improve SQL injection detection capabilities.
+Switch `--text-only` is used for removing non-textual data (tags, JavaScript, styles, etc.) from the retrieved page content to further improve SQL injection detection capabilities.
 
 
 ## I am getting `[CRITICAL] connection timed` while I am able to browse the site normally?
 
-There are few WAF/IPS-es that filter out all sqlmap requests based on its default `User-Agent` HTTP header (e.g. `User-agent: sqlmap/1.0-dev`). To prevent this
-kind of situations you are advised to use switch `--random-agent`.
-If you are getting those kind of messages for all targets then you most probably need to properly set up your proxy settings (switches `--proxy`
+There are a few WAF/IPS solutions that filter out all sqlmap requests based on its default `User-Agent` HTTP header (e.g. `User-agent: sqlmap/1.0-dev`). To prevent this
+kind of situation you are advised to use switch `--random-agent`.
+If you are getting those kinds of messages for all targets then you most probably need to properly set up your proxy settings (switches `--proxy`
 and/or `--ignore-proxy`).
 
 
@@ -166,9 +166,9 @@ It is possible to run those statements as well as any other statement on the tar
 
 ## sqlmap is not able to detect/exploit injection while other commercial tools are?
 
-In most of those kind of cases blatant error message detection is used by commercial tools leading to *false positive* claims. You have to be aware that a
+In most of those kinds of cases blatant error message detection is used by commercial tools leading to *false positive* claims. You have to be aware that a
 DBMS error message does not mean that the affected web application is vulnerable to SQL injection attacks. sqlmap goes several steps further and never claims
-an injection point without making through tests if it can be exploited on the first place.
+an injection point without making thorough tests of whether it can be exploited in the first place.
 
 
 ## How can I dump only certain entries of a table based on my condition?

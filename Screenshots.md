@@ -8,7 +8,7 @@ Concatenation of three tamper scripts to obfuscate the injected SQL payloads (op
 
 ![Tamper scripts in action](images/sqlmap_tamper_in_action.png)
 
-Cracking dumped databased users' password hashes (switch `--passwords`):
+Cracking dumped database users' password hashes (switch `--passwords`):
 
 ![Users' password hashes cracking](images/sqlmap_cracking_password_hashes.png)
 
@@ -20,7 +20,7 @@ Mnemonics (option `-z` set to `"flu,bat,tec=B"`):
 
 ![Mnemonics usage](images/sqlmap_mnemonics.png)
 
-Conducting through tests only if positive heuristic(s) (switch `--smart`):
+Conducting thorough tests only if positive heuristic(s) (switch `--smart`):
 
 ![Smart mode](images/sqlmap_smart.png)
 
@@ -46,7 +46,7 @@ OS pwn mode (Meterpreter) (switch `--os-pwn`):
 
 OS shell mode (switch `--os-shell`):
 
-![SQL shell mode](images/sqlmap_os_shell.png)
+![OS shell mode](images/sqlmap_os_shell.png)
 
 SQL shell mode (switch `--sql-shell`):
 
